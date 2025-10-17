@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+</head>
+<body style="background-color: blanchedalmond;">
+    <ul>
+        <a href="index.html"><li>Home Page</li></a>
+        <a href="login.html"><li>Login</li></a>
+        <a href="aboutus.html"><li>About Us</li></a>
+    </ul>
+    <h2 style="color: red; text-align: center;">FOR US TO SERVE YOU BETTER, PLEASE FILL THE CONTACT FORM BELOW:</h2>
+    <b><p>Contact Information:</p></b>
+    <form method="post" action="submit">
+        <label for="firstname">First Name:</label>
+        <input type="text" id="fname" required>
+        <label for="lastname">Last Name:</label>
+        <input type="text" id="lname" required>
+        <br>
+        <br>
+        <label for="address">Address:</label>
+        <input type="text" id="address" style="width: 500px;" required>
+        <br>
+        <br>
+        <label for="city">City:</label>
+        <input type="text" id="city" required>
+        <label for="state">State:</label>
+        <select>
+            <option value="ogun">OGUN</option>
+            <option value="lagos">LAGOS</option>
+            <option value="osun">OSUN</option>
+            <option value="pharcourt">PORT HARCOURT</option>
+            <option value="imo">IMO</option>
+        </select>
+        <label for="zipcode">Zip Code:</label>
+        <input type="text" id="zcode" required>
+        <br>
+        <br>
+        <label for="phone">Phone Number:</label>
+        <input type="text" id="phone" required>
+        <label for="btc">Best Time to Call:</label>
+        <select>
+            <option>Morning</option>
+            <option>Afternoon</option>
+            <option>Night</option>
+        </select>
+        <br>
+        <br>
+        <label for="email">E-mail Address:</label>
+        <input type="text" id="email" style="width: 350px;" required>
+        <br>
+        <br>
+        <label for="cardescription"><b>Car Description</b></label>
+        <br>
+        <br>
+        <textarea id="cardescription" name="cardescription" rows="10" cols="100" required></textarea>
+        <br>
+        <br>
+        <input type="submit" value="submit">
+        <br>
+        <br>
+        <br>
+        <h3>Security Question</h3>
+        <p>Please answer this common sense question to restrict automated spamming programs. </p>
+        <p>*What letter comes before 'M' in the English alphabet?</p>
+        <input type="text" id="squestions" required>
+        <p style="color: blue;">Different Security Question</p> 
+
+
+    </form>
+</body>
+</html>
